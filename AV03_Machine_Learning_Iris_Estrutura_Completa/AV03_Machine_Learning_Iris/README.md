@@ -14,11 +14,15 @@ Este repositório organiza de forma modular, rastreável e visualmente navegáve
 ```text
 AV03_Machine_Learning_Iris/
 ├── README.md                      # Este guia central (apresentação prévia e navegação rápida)
-├── apresentacao/
+├── apresentação/
 │   └── README.md                  # Apresentação final do aluno (Canvas previsto x realizado e roteiro)
+├── dados/
+│   └── iris.csv                   # Base de dados original (150 flores, 3 espécies, 4 medidas em cm)
 ├── graficos/
 │   ├── README.md                  # Galeria indexada dos 20 gráficos
 │   └── grafico_01.png ... 20.png  # Gráficos gerados em Python alinhados a cada questão
+├── notebook_colab/
+│   └── projeto_iris_av03.ipynb    # Notebook completo executado no Google Colab (SEED = 42)
 └── questoes/
     └── questao_01.md ... 20.md    # Arquivos individuais com enunciado, contas, resposta e gráfico
 ```
