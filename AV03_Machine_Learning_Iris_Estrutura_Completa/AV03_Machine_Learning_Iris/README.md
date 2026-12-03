@@ -70,3 +70,5 @@ AV03_Machine_Learning_Iris/
 * **Bloco 4 — Avaliação e Regularização (Aulas 11 a 13):** Limiar ótimo teórico de custo $= 0,167$; validação cruzada repetida ($5\times 3$) seleciona a **Regressão Logística** ($0,958 \pm 0,031$) pela regra de 1 desvio-padrão do SVM ($0,972 \pm 0,026$).
 * **Bloco 5 — Não Supervisionado (Aulas 14 a 17):** K-Means com `k-means++` evita mínimos locais ($140,966$ vs $192,037$); pureza em $k=3$ de **$83,3\%$** ($125/150$); DBSCAN (`eps=0,7`) identifica 2 grupos densos com $5,33\%$ de ruído; PCA requer **3 componentes** ($99,48\%$) para reter $\ge 99\%$ da variância.
 * **Bloco 6 — Reprodutibilidade e Entrega (Aulas 18 a 20):** Semente `42` garante determinismo ($0,933$); regra `confiança < 0,80` encaminha 28 flores ($23,3\%$) ao botânico e captura **100% dos erros**; todas as metas do Canvas atingidas no teste final (Acurácia $0,933$, Menor Recall $0,900$, $R^2 = 0,970$).
+
+* Projeto realizado por: Wallace Melo e Izabela Costa
